@@ -9,3 +9,4 @@ We will be looking closely at two instruments that were standardized between 180
 **French Horn** 
 ![dsc08881-jpg-jpg](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/f35df823-99a8-42d1-861e-2be2c1d3142e)
 
+The French horn has not always been what it is today. In fact is was actually not even meant for music in its earliest time. It was used like a lot of instruments for signaling to others while hunting. We are focusing on the more modern French horn that we recognize in symphonies around the world. Ironically enough, the French horn was not actually invented by someone French. “The French horn as is commonly seen today, with valves to change the pitch, was invented in 1814 and patented in 1818 by a German horn player named Heinrich Stolzel” (Mathews 1). 
