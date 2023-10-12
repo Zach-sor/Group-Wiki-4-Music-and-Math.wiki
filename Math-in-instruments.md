@@ -1,0 +1,11 @@
+**Instruments in History**
+
+Thorough all of history people have been making music. Whether they were simply banging on something to keep a beat or blowing through a horn carved from an animal. As we progressed as a civilization, the music we wanted to listen to became more complicated and could be shared with people from all over. The only way to share our music is to have consistent instruments that created the same sounds regardless of who made them. This requires standardization and close mathematical structures that would define parameters and attributes that each instrument would need to have.
+
+**Metal Vs Wood** 
+
+We will be looking closely at two instruments that were standardized between 1800-1900 AD. The first is the French Horn and the second is the Saxophone. At first glance I hope that most of you will say that both of these instruments are made of metal. For the most part you are right. The body of both of these instruments is in fact made of metal but we are more concerned with how the instruments use mathematics to produce sound and this is where they differ. The French Horn uses a metal mouth piece in conjunction with rotating valves that the operator opens and closes allowing for different notes and octaves of those notes to ne heard from the bell of the instrument. The saxophone on the other hand uses a mouthpiece that is either plastic or wood with a wooden reed that works via the pressure of air passing through the instrument in order for its notes to be heard.
+
+**French Horn** 
+![dsc08881-jpg-jpg](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/f35df823-99a8-42d1-861e-2be2c1d3142e)
+
