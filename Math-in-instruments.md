@@ -10,3 +10,14 @@ We will be looking closely at two instruments that were standardized between 180
 ![dsc08881-jpg-jpg](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/f35df823-99a8-42d1-861e-2be2c1d3142e)
 
 The French horn has not always been what it is today. In fact is was actually not even meant for music in its earliest time. It was used like a lot of instruments for signaling to others while hunting. We are focusing on the more modern French horn that we recognize in symphonies around the world. Ironically enough, the French horn was not actually invented by someone French. “The French horn as is commonly seen today, with valves to change the pitch, was invented in 1814 and patented in 1818 by a German horn player named Heinrich Stolzel” (Mathews 1). 
+
+**French Horn Harmonics**
+
+In order to understand how to make all French horns sound the same we must look at the harmonics. This is that sound comes to us in the form of sound waves which osculate up and down causing our ears to pick up different vibrations. The French horn has three valves which allows for the user to change these vibrations as seen below. 
+
+![Screenshot 2023-10-11 at 9 32 34 PM](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/8414a534-3562-45d1-bc83-6932c874b2ec)
+
+As long as the valve are pressed in the same way and the users mouth is using the mouthpiece to create the same active, the notes will be played at the same pitch. These measurements allow for a consistant sound across multiple instruments instead of each instrument sounding different. The image below also shows a breakdown of how the different frequencies are calculated. 
+
+![Screenshot 2023-10-11 at 9 33 27 PM](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/b488f2fa-7ae0-40e7-82f8-58a81e10e38b)
+
