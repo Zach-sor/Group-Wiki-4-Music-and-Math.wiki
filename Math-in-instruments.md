@@ -6,8 +6,9 @@ Thorough all of history people have been making music. Whether they were simply 
 
 We will be looking closely at two instruments that were standardized between 1800-1900 AD. The first is the French Horn and the second is the Saxophone. At first glance I hope that most of you will say that both of these instruments are made of metal. For the most part you are right. The body of both of these instruments is in fact made of metal but we are more concerned with how the instruments use mathematics to produce sound and this is where they differ. The French Horn uses a metal mouth piece in conjunction with rotating valves that the operator opens and closes allowing for different notes and octaves of those notes to ne heard from the bell of the instrument. The saxophone on the other hand uses a mouthpiece that is either plastic or wood with a wooden reed that works via the pressure of air passing through the instrument in order for its notes to be heard.
 
-**French Horn** 
+**[French Horn](https://hub.yamaha.com/winds/brass/meet-the-french-horn/)** 
 ![dsc08881-jpg-jpg](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/f35df823-99a8-42d1-861e-2be2c1d3142e)
+
 
 The French horn has not always been what it is today. In fact is was actually not even meant for music in its earliest time. It was used like a lot of instruments for signaling to others while hunting. We are focusing on the more modern French horn that we recognize in symphonies around the world. Ironically enough, the French horn was not actually invented by someone French. “The French horn as is commonly seen today, with valves to change the pitch, was invented in 1814 and patented in 1818 by a German horn player named Heinrich Stolzel” (Mathews 1). 
 
@@ -20,4 +21,10 @@ In order to understand how to make all French horns sound the same we must look 
 As long as the valve are pressed in the same way and the users mouth is using the mouthpiece to create the same active, the notes will be played at the same pitch. These measurements allow for a consistant sound across multiple instruments instead of each instrument sounding different. The image below also shows a breakdown of how the different frequencies are calculated. 
 
 ![Screenshot 2023-10-11 at 9 33 27 PM](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/b488f2fa-7ae0-40e7-82f8-58a81e10e38b)
+
+**[Saxophone](https://www.yamaha.com/en/musical_instrument_guide/saxophone/structure/)**
+
+![structure_main](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/db20f806-3cdb-4290-9da8-c45d184e6622)
+
+The sagaphone is a very special instrument. It was conceived and created in the early 1840s in Belgium by [Adolphe Sax](https://www.adolphesax.be/en/adolphe-sax/). Later Sax patented his design in Paris in 1846. What make this so special is that not many instruments are invented by one person. Typically we see groups of people that come together on a design. What is the reward for inventing a new instrument? It is naming it of course. Thus the saxophone was born. 
 
