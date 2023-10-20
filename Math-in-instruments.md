@@ -14,7 +14,7 @@ The French horn has not always been what it is today. In fact is was actually no
 
 **French Horn Harmonics**
 
-In order to understand how to make all French horns sound the same we must look at the harmonics. This is that sound comes to us in the form of sound waves which osculate up and down causing our ears to pick up different vibrations. The French horn has three valves which allows for the user to change these vibrations as seen below. 
+In order to understand how to make all French horns sound the same we must look at the harmonics. Sound comes to us in the form of sound waves, which osculate up and down causing our ears to pick up different vibrations. The French horn has three valves which allows for the user to change these vibrations as seen below. The valves are called rotating valves which have small holes that as the name describes turn when the button is pressed allowing for differing amounts of air and sound to pass through the instrument.  
 
 ![Screenshot 2023-10-11 at 9 32 34 PM](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/8414a534-3562-45d1-bc83-6932c874b2ec)
 
@@ -22,9 +22,22 @@ As long as the valve are pressed in the same way and the users mouth is using th
 
 ![Screenshot 2023-10-11 at 9 33 27 PM](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/b488f2fa-7ae0-40e7-82f8-58a81e10e38b)
 
+**French Horn Mouthpiece**
+
+Here will be the information and picture of the mouthpiece for the French or. 
+
 **[Saxophone](https://www.yamaha.com/en/musical_instrument_guide/saxophone/structure/)**
 
 ![structure_main](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/db20f806-3cdb-4290-9da8-c45d184e6622)
 
 The sagaphone is a very special instrument. It was conceived and created in the early 1840s in Belgium by [Adolphe Sax](https://www.adolphesax.be/en/adolphe-sax/). Later Sax patented his design in Paris in 1846. What make this so special is that not many instruments are invented by one person. Typically we see groups of people that come together on a design. What is the reward for inventing a new instrument? It is naming it of course. Thus the saxophone was born. 
 
+**Saxophone Harmonics** 
+
+Here will be the information for the Saxophone harmonics.
+
+**Saxophone Mouthpiece**
+
+Here will be the information and picture of the saxafone mouthpiece. 
+
+**Bibliography** 
