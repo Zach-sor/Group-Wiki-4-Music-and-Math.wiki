@@ -2,7 +2,7 @@ During the period from the 1800-1900AD there were quite a few miraculous discove
 
 # [Mathematicians that were involved with music](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/wiki/1.-Mathematicians-that-were-involved-with-music)
 
-# 
+# [Musical Theory](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/wiki/2.-Musical-Theory)
 
 #
 
