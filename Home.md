@@ -6,4 +6,4 @@ During the period from the 1800-1900AD there were quite a few miraculous discove
 
 # [The Physics of Musical Instruments](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/wiki/3.-The-Physics-of-Musical-Instruments)
 
-#
+# [Math in Instruments](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/wiki/Math-in-instruments)
