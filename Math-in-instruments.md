@@ -24,7 +24,7 @@ As long as the valve are pressed in the same way and the users mouth is using th
 
 **French Horn Mouthpiece**
 
-Here will be the information and picture of the mouthpiece for the French or. 
+The mouthpiece as stated before for the French horn is made of metal. It is wider on one end with a small hole that exits into the instrument. The player will purse their lips together and make something of a buzzing sound like a bee to push air through the instrument. If the player changes the tone of their buzzing, it allows them to change the octave with the instrument. For further reading click [here](https://colindorman.com/choosing-a-mouthpiece/). 
 
 **[Saxophone](https://www.yamaha.com/en/musical_instrument_guide/saxophone/structure/)**
 
@@ -34,10 +34,16 @@ The sagaphone is a very special instrument. It was conceived and created in the 
 
 **Saxophone Harmonics** 
 
-Here will be the information for the Saxophone harmonics.
+The saxophone creates sound in a very different way. Unlike the French horn whit only has a few valves, the saxophone has many buttons. The sound passes through the instrument in the form of air pressure. as each carefully button is pressed by the player, small amounts of air pass out of the sides of the instrument. This loss of pressure changes the pressure and the vibration that passes to the end of the instrument. The resulting sound we hear is from the remaining air that makes it all the way to the end. 
+
+![U(P)](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/e2c77d83-0e73-43e5-91d7-1e033de283a1)
+
+This image shows how the pressure in the instrument changes when the buttons are pressed. 
 
 **Saxophone Mouthpiece**
 
-Here will be the information and picture of the saxafone mouthpiece. 
+The saxophone mouthpiece is also very different from the mouthpiece that is used with the French horn. This mouthpiece is made of either wood or plastic and uses a wooden reed on the bottom. The player will curl their lower lip in an insert only a small portion of the mouthpiece into their mouth. They will then tighten their lips for a good seal and blow air from their diaphragm. Depending on the octave of the note and how much air is required for that note will dictate how long in between breaths. It will be less than the French horn for sure.  
+
+![Saxophone-Mouthpiece-Buying-Guide-How-to-Choose-a-Sax-Mouthpiece-Featured-Image-1050x543](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/d208cc4b-53df-4708-9842-c0caaeb13cac)
 
 **Bibliography** 
