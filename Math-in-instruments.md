@@ -10,7 +10,7 @@ We will be looking closely at two instruments that were standardized between 180
 ![dsc08881-jpg-jpg](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/f35df823-99a8-42d1-861e-2be2c1d3142e)
 
 
-The French horn has not always been what it is today. In fact is was actually not even meant for music in its earliest time. It was used like a lot of instruments for signaling to others while hunting. We are focusing on the more modern French horn that we recognize in symphonies around the world. Ironically enough, the French horn was not actually invented by someone French. “The French horn as is commonly seen today, with valves to change the pitch, was invented in 1814 and patented in 1818 by a German horn player named Heinrich Stolzel” (Mathews 1). 
+The French horn has not always been what it is today. In fact is was actually not even meant for music in its earliest time. It was used like a lot of instruments for signaling to others while hunting. We are focusing on the more modern French horn that we recognize in symphonies around the world. Ironically enough, the French horn was not actually invented by someone French. “The French horn as is commonly seen today, with valves to change the pitch, was invented in 1814 and patented in 1818 by a German horn player named Heinrich Stolzel” (Mathews 2021). The music that is read is often in the same key as a clarinet which has always been quite interesting to me because the instruments do not sound at all similar to me. 
 
 **French Horn Harmonics**
 
@@ -18,19 +18,21 @@ In order to understand how to make all French horns sound the same we must look 
 
 ![Screenshot 2023-10-11 at 9 32 34 PM](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/8414a534-3562-45d1-bc83-6932c874b2ec)
 
-As long as the valve are pressed in the same way and the users mouth is using the mouthpiece to create the same active, the notes will be played at the same pitch. These measurements allow for a consistant sound across multiple instruments instead of each instrument sounding different. The image below also shows a breakdown of how the different frequencies are calculated. 
+As long as the valve are pressed in the same way and the users mouth is using the mouthpiece to create the same active, the notes will be played at the same pitch. These measurements allow for a consistant sound across multiple instruments instead of each instrument sounding different. The image below also shows a breakdown of how the different frequencies are calculated. Notice that the valve rotates which changes how the air vibrates through the French horn. It is amazing that this type of technology went into something to make music during this time period. The image below shows the breakdown of the different parts for the above image. This will help with understanding what is happening.   
 
 ![Screenshot 2023-10-11 at 9 33 27 PM](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/b488f2fa-7ae0-40e7-82f8-58a81e10e38b)
 
 **French Horn Mouthpiece**
 
-The mouthpiece as stated before for the French horn is made of metal. It is wider on one end with a small hole that exits into the instrument. The player will purse their lips together and make something of a buzzing sound like a bee to push air through the instrument. If the player changes the tone of their buzzing, it allows them to change the octave with the instrument. For further reading click [here](https://colindorman.com/choosing-a-mouthpiece/). 
+![mouthpiece-diagram250w-neg234](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/a1b463b2-eb1c-40da-b1a5-0df265d36f25)
+
+The mouthpiece as stated before for the French horn is made of metal. It is wider on one end with a small hole that exits into the instrument. The funnel shape help direct the airflow into the instrument (_The Different Parts of a French Horn: The Anatomy and Structure_, 2021). The player will purse their lips together and make something of a buzzing sound like a bee to push air through the instrument. If the player changes the tone of their buzzing, it allows them to change the octave with the instrument. For further reading click [here](https://colindorman.com/choosing-a-mouthpiece/). 
 
 **[Saxophone](https://www.yamaha.com/en/musical_instrument_guide/saxophone/structure/)**
 
 ![structure_main](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/db20f806-3cdb-4290-9da8-c45d184e6622)
 
-The sagaphone is a very special instrument. It was conceived and created in the early 1840s in Belgium by [Adolphe Sax](https://www.adolphesax.be/en/adolphe-sax/). Later Sax patented his design in Paris in 1846. What make this so special is that not many instruments are invented by one person. Typically we see groups of people that come together on a design. What is the reward for inventing a new instrument? It is naming it of course. Thus the saxophone was born. 
+The sagaphone is a very special instrument. It was conceived and created in the early 1840s in Belgium by [Adolphe Sax](https://www.adolphesax.be/en/adolphe-sax/) (_The History of the Saxophone | Woodwind & Brasswind : The Music Room_, 2019). Later Sax patented his design in Paris in 1846. What make this so special is that not many instruments are invented by one person. Typically we see groups of people that come together on a design. What is the reward for inventing a new instrument? It is naming it of course. Thus the saxophone was born. 
 
 **Saxophone Harmonics** 
 
@@ -42,8 +44,19 @@ This image shows how the pressure in the instrument changes when the buttons are
 
 **Saxophone Mouthpiece**
 
-The saxophone mouthpiece is also very different from the mouthpiece that is used with the French horn. This mouthpiece is made of either wood or plastic and uses a wooden reed on the bottom. The player will curl their lower lip in an insert only a small portion of the mouthpiece into their mouth. They will then tighten their lips for a good seal and blow air from their diaphragm. Depending on the octave of the note and how much air is required for that note will dictate how long in between breaths. It will be less than the French horn for sure.  
+![mnFmouthpiece1](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/9a4914cf-d2dc-4339-8c25-f664653163ec)
+
+The saxophone mouthpiece is also very different from the mouthpiece that is used with the French horn. This mouthpiece is made of either wood or plastic and uses a wooden reed on the bottom. You can find metal mouthpieces but they are far less common. The player will curl their lower lip in an insert only a small portion of the mouthpiece into their mouth. They will then tighten their lips for a good seal and blow air from their diaphragm. Depending on the octave of the note and how much air is required for that note will dictate how long in between breaths. It will be less than the French horn for sure.  
 
 ![Saxophone-Mouthpiece-Buying-Guide-How-to-Choose-a-Sax-Mouthpiece-Featured-Image-1050x543](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/d208cc4b-53df-4708-9842-c0caaeb13cac)
 
 **Bibliography** 
+
+Mathew, I. (2021, December 3). What is a French Horn? [Review of What is a French Horn?]. Study. https://study.com/academy/lesson/french-horn-history-facts-songs.html#:~:text=The%20French%20horn%20as%20is,horn%20player%20named%20Heinrich%20Stolzel
+‌
+
+The Different Parts Of A French Horn: The Anatomy And Structure. (2021, November 10). https://hellomusictheory.com/learn/parts-of-the-french-horn/
+
+
+The History of the Saxophone | Woodwind & Brasswind : The Music Room. (2019, September 1). Wwbw.com. https://www.wwbw.com/the-music-room/history-of-the-saxophone
+‌
