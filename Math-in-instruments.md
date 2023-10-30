@@ -46,7 +46,7 @@ This image shows how the pressure in the instrument changes when the buttons are
 
 ![mnFmouthpiece1](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/9a4914cf-d2dc-4339-8c25-f664653163ec)
 
-The saxophone mouthpiece is also very different from the mouthpiece that is used with the French horn. This mouthpiece is made of either wood or plastic and uses a wooden reed on the bottom. You can find metal mouthpieces but they are far less common. The player will curl their lower lip in an insert only a small portion of the mouthpiece into their mouth. They will then tighten their lips for a good seal and blow air from their diaphragm. Depending on the octave of the note and how much air is required for that note will dictate how long in between breaths. It will be less than the French horn for sure.  
+The [saxophone mouthpiece](https://www.goshen.edu/academics/2010/10/26/physics-of-music-matthew-rody/) is also very different from the mouthpiece that is used with the French horn. This mouthpiece is made of either wood or plastic and uses a wooden reed on the bottom. You can find metal mouthpieces but they are far less common. The player will curl their lower lip in an insert only a small portion of the mouthpiece into their mouth. They will then tighten their lips for a good seal and blow air from their diaphragm. Depending on the octave of the note and how much air is required for that note will dictate how long in between breaths. It will be less than the French horn for sure.  
 
 ![Saxophone-Mouthpiece-Buying-Guide-How-to-Choose-a-Sax-Mouthpiece-Featured-Image-1050x543](https://github.com/Zach-sor/Group-Wiki-4-Music-and-Math/assets/147679858/d208cc4b-53df-4708-9842-c0caaeb13cac)
 
